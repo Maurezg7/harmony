@@ -1,0 +1,17 @@
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/BackendApplication.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/controllers/AlbumController.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/controllers/DownloadController.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/controllers/PlaylistController.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/controllers/SongController.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/models/entity/Album.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/models/entity/Playlist.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/models/entity/Song.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/models/entity/User.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/repositories/AlbumRepository.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/repositories/PlaylistRepository.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/repositories/SongRepository.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/repositories/UserRepository.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/services/AlbumService.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/services/DownloadService.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/services/PlaylistService.java
+/home/maudev/Documentos/CODE/harmony/backend/src/main/java/maurezg7/backend/services/SongService.java
